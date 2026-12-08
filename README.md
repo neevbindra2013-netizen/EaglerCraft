@@ -3,7 +3,7 @@ How to play eaglercraft w/o search history
 For your first time setting up Eaglercraft without search history, follow these steps:
 
 1. **IMPORTANT:** Visit `http://example.com` *(make sure it starts with `http://`, not `https://`)*
-2. Press `Cmd + Option + J` (Mac) or `Ctrl + Shift + J` (Windows/Chromebook) to open the Console, and paste in this script:
+2. Press `Cmd + Option + J` (Mac) or `Ctrl + Shift + J` (Windows/Chromebook) to open the Console, and paste in this script, then type in allow pasting and paste it again:
 
 ```javascript
 (function(){
