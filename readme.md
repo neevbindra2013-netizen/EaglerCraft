@@ -1,7 +1,10 @@
-For your first time setting eaglercraft without search history up, follow these steps.
-1. IMPORTANT: visit http://example.com
-2. Press command+option+j and paste in this script into the console:```javascript
-javascript:(function(){
+For your first time setting up Eaglercraft without search history, follow these steps:
+
+1. **IMPORTANT:** Visit `http://example.com` *(make sure it starts with `http://`, not `https://`)*
+2. Press `Cmd + Option + J` (Mac) or `Ctrl + Shift + J` (Windows/Chromebook) to open the Console, and paste in this script:
+
+```javascript
+(function(){
   var w = window.open('about:blank', '_blank');
   w.document.write(
     '<body style="background:#111;color:#fff;font-family:sans-serif">' +
@@ -37,10 +40,10 @@ javascript:(function(){
   w.document.close();
 })();
 ```
-3. Click Choose file and choose your 26.3.html file
-4. Load Eagler and wait until it prompts you to log in. Then, if on java, use the same username as your java account so the accounts
-automatically link. If you are on bedrock, put any username and follow the steps in the Minecraft Server Groupchat to link your eagler
-and Bedrock accounts.
-5. Click add server, and type in the ip sent in the google doc, making sure you clicked relay as opposed to wisp or eaglerx.
-6. Press play and log in with your password.
-If you are playing any time after the first, just do steps 1 and 2.
+
+3. Click **Choose File** and choose your `26.3.html` file.
+4. Load Eagler and wait until it prompts you to log in. Then, if on Java, use the same username as your Java account so the accounts automatically link. If you are on Bedrock, put any username and follow the steps in the Minecraft Server Groupchat to link your Eagler and Bedrock accounts.
+5. Click **Add Server**, and type in the IP sent in the Google Doc, making sure you clicked **Relay** as opposed to Wisp or EaglerX.
+6. Press **Play** and log in with your password.
+
+> **Note:** If you are playing any time after the first, just do **steps 1 and 2**.
